@@ -1,0 +1,56 @@
+# ============================
+# Environment Variables
+# ============================
+.env
+.env.*
+
+# ============================
+# Python
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# ============================
+# Jupyter Notebook
+# ============================
+.ipynb_checkpoints/
+
+# ============================
+# Selenium / Browser Profiles
+# ============================
+chrome_profile/
+
+# ============================
+# Project Outputs
+# ============================
+outputs/
+downloaded_files/
+
+# ============================
+# IDE / Editor
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================
+# OS Generated
+# ============================
+Thumbs.db
+Desktop.ini
+.DS_Store
