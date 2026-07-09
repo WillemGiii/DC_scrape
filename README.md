@@ -48,15 +48,12 @@ Password=你的Dcard密碼
 Case05_動態爬蟲案例Dcard/
 ├── .env                        # 環境變數（帳號密碼），需自行建立
 ├── .gitignore                  # Git 忽略規則
+├── README.md                   # 本說明文件
 ├── Test_Dcard_SB_href_v2.py    # 主程式：Dcard 自動登入（修正版）
-├── Test_Dcard_SB_href.py       # 初版：以 href 導航策略登入
-├── Test_Dcard_SB_href_debug.py # 除錯版：供排查問題使用
-├── debug_fill_login.py         # 除錯用：測試表單填入流程
-├── debug_inspect.py            # 除錯用：檢查頁面元素
 ├── Test_Dcard.ipynb            # Jupyter Notebook 互動式版本
-├── chrome_profile/             # Chrome 使用者設定檔（自動產生）
-├── outputs/                    # 爬蟲輸出資料
-└── downloaded_files/           # 下載的檔案
+├── chrome_profile/             # Chrome 使用者設定檔（自動產生，已 gitignore）
+├── outputs/                    # 爬蟲輸出資料（已 gitignore）
+└── downloaded_files/           # 下載的檔案（已 gitignore）
 ```
 
 ### 6. 執行方式
